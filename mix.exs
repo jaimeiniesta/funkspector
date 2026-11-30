@@ -83,7 +83,7 @@ defmodule Funkspector.Mixfile do
       # default Req adapter do not pull in hackney at all.
       {:hackney, "~> 1.21 or ~> 4.0", optional: true},
       {:httpoison, "~> 2.3 or ~> 3.0", optional: true},
-      {:floki, "~> 0.37.0"},
+      {:floki, "~> 0.37.0 or ~> 0.38.0"},
       {:sweet_xml, "~> 0.7.5"},
       {:mock, "~> 0.3.9", only: :test},
       {:bypass, "~> 2.1", only: :test},

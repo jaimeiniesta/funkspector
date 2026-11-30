@@ -2,6 +2,14 @@
 
 All notable changes to Funkspector are documented in this file.
 
+## [2.1.1] - Unreleased
+
+Allow Floki 0.38.
+
+- Widen the requirement to `{:floki, "~> 0.37.0 or ~> 0.38.0"}`. The 0.37 pin kept apps that depend on Funkspector from upgrading Floki.
+- Floki 0.38 removed the functions and clauses that took raw HTML strings. Funkspector already parses with `Floki.parse_document!/1` before `Floki.find/2` and `Floki.attribute/2`, so no code changed. 0.38.5 also makes parsing of unbalanced tags linear instead of quadratic.
+- `mix.lock` and `mix.legacy.lock` now track Floki 0.38.5.
+
 ## [2.1.0](https://github.com/jaimeiniesta/funkspector/compare/6d70092...63d4ff6) - 2026-11-27
 
 Bounded and streaming downloads with the Req adapter, and a hook to check each URL before it is requested.
