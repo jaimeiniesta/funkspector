@@ -4,7 +4,7 @@ defmodule Funkspector.Mixfile do
   def project do
     [
       app: :funkspector,
-      version: "2.1.0",
+      version: "2.1.1",
       elixir: "~> 1.17",
       description: "Web page inspector for Elixir",
       package: package(),

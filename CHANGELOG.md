@@ -2,7 +2,7 @@
 
 All notable changes to Funkspector are documented in this file.
 
-## [2.1.1] - Unreleased
+## [2.1.1](https://github.com/jaimeiniesta/funkspector/compare/bef07e0...8aef589) - 2026-11-30
 
 Allow Floki 0.38.
 
